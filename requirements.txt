@@ -1,0 +1,7 @@
+flask
+pypdf
+sentence-transformers
+faiss-cpu
+google-genai
+python-dotenv
+boto3

@@ -1,0 +1,71 @@
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: #0B1120;
+  color: #F8FAFC;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 40px 16px;
+}
+
+.container { width: 100%; max-width: 640px; }
+
+h1 { font-size: 28px; margin-bottom: 4px; }
+.subtitle { color: #94A3B8; font-size: 14px; margin-bottom: 24px; }
+
+.hidden { display: none !important; }
+
+/* Upload */
+#upload-section { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+#file-input { color: #94A3B8; font-size: 13px; }
+#upload-status { width: 100%; font-size: 13px; margin-top: 4px; }
+#upload-status.error { color: #f87171; }
+#upload-status.success { color: #4ade80; }
+#upload-status.loading { color: #60A5FA; }
+
+/* Buttons */
+.btn {
+  background: #2563EB; color: #fff; border: none; border-radius: 8px;
+  padding: 8px 18px; font-size: 14px; font-weight: 600; cursor: pointer;
+}
+.btn:hover { background: #1D4ED8; }
+.btn:disabled { opacity: .4; cursor: not-allowed; }
+
+#clear-btn {
+  background: #dc2626; color: #fff; border: none; border-radius: 8px;
+  padding: 6px 14px; font-size: 13px; cursor: pointer; margin-bottom: 14px;
+}
+#clear-btn:hover { background: #b91c1c; }
+
+#doc-label { color: #94A3B8; font-size: 13px; margin-bottom: 8px; }
+
+/* Chat */
+#chat-messages {
+  display: flex; flex-direction: column; gap: 10px;
+  max-height: 55vh; overflow-y: auto; margin-bottom: 14px;
+}
+
+.bubble {
+  background: #151F32; border: 1px solid #293951; border-radius: 10px;
+  padding: 12px 16px; font-size: 14px; line-height: 1.5; white-space: pre-wrap;
+  max-width: 90%;
+}
+.bubble.user { align-self: flex-end; background: #1e3a5f; border-color: #2d5a8e; }
+.bubble.assistant { align-self: flex-start; }
+.bubble .role { font-size: 11px; font-weight: 700; color: #60A5FA; margin-bottom: 4px; }
+
+.source {
+  background: #0e1829; border: 1px solid #293951; border-radius: 6px;
+  padding: 8px 12px; margin-top: 8px; font-size: 12px; color: #CBD5E1;
+}
+.source summary { cursor: pointer; font-weight: 600; color: #94A3B8; font-size: 12px; }
+
+/* Ask bar */
+#ask-form { display: flex; gap: 8px; }
+#ask-form input {
+  flex: 1; background: #151F32; border: 1px solid #293951; border-radius: 8px;
+  padding: 10px 14px; color: #F8FAFC; font-size: 14px; outline: none;
+}
+#ask-form input:focus { border-color: #2563EB; }

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DocuMind AI</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>📚 DocuMind AI</h1>
+    <p class="subtitle">Upload a PDF and ask questions about it.</p>
+
+    <!-- Upload -->
+    <div id="upload-section">
+      <input type="file" id="file-input" accept=".pdf" />
+      <button id="process-btn" class="btn" disabled>⚡ Process</button>
+      <p id="upload-status"></p>
+    </div>
+
+    <!-- Chat -->
+    <div id="chat-section" class="hidden">
+      <p id="doc-label"></p>
+      <button id="clear-btn">🗑️ Clear</button>
+      <div id="chat-messages"></div>
+      <form id="ask-form">
+        <input type="text" id="question-input" placeholder="Ask something…" autocomplete="off" />
+        <button type="submit" class="btn">Send</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
