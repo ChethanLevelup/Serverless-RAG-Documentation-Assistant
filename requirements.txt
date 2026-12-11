@@ -1,7 +1,9 @@
 flask
 pypdf
 sentence-transformers
-faiss-cpu
+faiss-cpu==1.9.0.post1
+numpy==2.2.6
 google-genai
 python-dotenv
 boto3
+gunicorn
